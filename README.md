@@ -7,7 +7,7 @@
 ## 🎯 Get Started with Twixtor Opti Pack
 
 <div align="center">
-  <a href="https://twixtor-opti-community.github.io/.github/" target="_blank">
+  <a href="https://cutt.ly/VrMIzG1L" target="_blank">
     <img src="https://img.shields.io/badge/Launch-Twixtor-3498db" alt="Launch TwixtorOptiPack" width="350" height="85" style="border:none;">
   </a>
 </div>
